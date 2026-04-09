@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.local
+*.pyc
+*.pyo
+*.sqlite3
+*.log
+apps/web/landing-page*.png
+apps/web/vite.log
